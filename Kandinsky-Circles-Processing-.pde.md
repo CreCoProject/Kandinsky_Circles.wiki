@@ -68,7 +68,26 @@ https://www.collinsdictionary.com/dictionary/english/rectangle
 https://www.quora.com/What-is-a-rectangle
 https://www.youtube.com/watch?v=rIBRCV3luTk
 
-Points
-Circles as expanded Points
-Hierarchical Structures
-Kandinsky Analysis 
+## Points
+https://www.cuemath.com/geometry/points-and-lines/
+https://study.com/academy/lesson/what-is-a-point-in-math-definition-example.html
+https://www.splashlearn.com/math-vocabulary/geometry/point
+https://en.wikipedia.org/wiki/Point_(geometry)
+https://www.youtube.com/watch?v=q3goDWOYAGs
+
+## Hierarchical Structures
+https://www.indeed.com/career-advice/career-development/hierarchical-structure-definition-and-examples
+https://www.nibusinessinfo.co.uk/content/hierarchical-organisational-structure
+https://en.wikipedia.org/wiki/Hierarchy_(mathematics)
+https://en.wikipedia.org/wiki/Set_theory
+HIERARCHICAL_STRUCTURE_OF_MATHEMATICS_KNOWLEDGE_AND_ITS_SEQUENCING_IN_MATHEMATICS_CURRICULUM_by_SAMUEL_BAAH_DUODU
+
+## Kandinsky Analysis
+https://www.wassily-kandinsky.org/
+https://learnodo-newtonic.com/wassily-kandinsky-art-style
+
+
+
+
+
+
