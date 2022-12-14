@@ -54,8 +54,20 @@ https://www.w3.org/TR/2005/WD-SVGMobile12-20050413/shapes.html
 https://flexbooks.ck12.org/cbook/ck-12-first-grade-math-resource-flexlet/section/7.1/primary/lesson/identify-basic-shapes/
 https://mlgstuition.com/what-are-the-16-basic-shapes/
 
-Triangle
-Rectangle
+## Triangle
+https://en.wikipedia.org/wiki/Triangle
+https://www.splashlearn.com/math-vocabulary/geometry/triangle
+https://byjus.com/maths/triangles/
+https://www.mathsisfun.com/triangle.html
+https://www.cuemath.com/geometry/triangles/
+
+## Rectangle
+https://en.wikipedia.org/wiki/Rectangle
+https://tutors.com/math-tutors/geometry-help/what-is-a-rectangle-definition-properties
+https://www.collinsdictionary.com/dictionary/english/rectangle
+https://www.quora.com/What-is-a-rectangle
+https://www.youtube.com/watch?v=rIBRCV3luTk
+
 Points
 Circles as expanded Points
 Hierarchical Structures
